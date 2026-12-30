@@ -1,0 +1,20 @@
+{
+  "functions": {
+    "api/calendar.js": {
+      "includeFiles": "private-calendars/**/*.json"
+    }
+  },
+  "routes": [
+    {
+      "src": "/private-calendars/.*",
+      "status": 404
+    },
+    {
+      "src": "/api/calendar",
+      "dest": "/api/calendar.js"
+    },
+    {
+      "handle": "filesystem"
+    }
+  ]
+}

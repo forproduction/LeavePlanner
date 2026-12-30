@@ -1,0 +1,171 @@
+{
+  "year": 2027,
+  "siteId": "gurugram-complex-102",
+  "siteName": "GURUGRAM COMPLEX (102)",
+  "holidays": {
+    "2027-01-01": {
+      "type": "RH",
+      "name": "New Year's Day"
+    },
+    "2027-01-14": {
+      "type": "RH",
+      "name": "Makar Sankranti / Magha Bihu"
+    },
+    "2027-01-15": {
+      "type": "CH",
+      "name": "Guru Gobind Singh's Jayanti / Pongal"
+    },
+    "2027-01-26": {
+      "type": "CH",
+      "name": "Republic Day"
+    },
+    "2027-02-11": {
+      "type": "RH",
+      "name": "Basant Panchmi / Sri Panchami"
+    },
+    "2027-02-19": {
+      "type": "RH",
+      "name": "Shivaji Jayanti"
+    },
+    "2027-02-20": {
+      "type": "RH",
+      "name": "Guru Ravidas Jayanti"
+    },
+    "2027-03-02": {
+      "type": "RH",
+      "name": "Maharishi Dayanand Saraswati Jayanti"
+    },
+    "2027-03-05": {
+      "type": "RH",
+      "name": "Jamat-ul-Vida"
+    },
+    "2027-03-06": {
+      "type": "RH",
+      "name": "Maha Shivratri"
+    },
+    "2027-03-10": {
+      "type": "CH",
+      "name": "Id-ul-Fitr (subject to moon sighting)"
+    },
+    "2027-03-22": {
+      "type": "RH",
+      "name": "Holika Dahan / Dolyatra"
+    },
+    "2027-03-23": {
+      "type": "CH",
+      "name": "Holi"
+    },
+    "2027-03-26": {
+      "type": "CH",
+      "name": "Good Friday"
+    },
+    "2027-03-28": {
+      "type": "RH",
+      "name": "Easter Sunday"
+    },
+    "2027-04-07": {
+      "type": "RH",
+      "name": "Chaitra Sukladi / Gudi Padwa / Ugadi"
+    },
+    "2027-04-14": {
+      "type": "RH",
+      "name": "Dr. B.R. Ambedkar Jayanti / Vaisakhi"
+    },
+    "2027-04-15": {
+      "type": "RH",
+      "name": "Ram Navami"
+    },
+    "2027-04-19": {
+      "type": "CH",
+      "name": "Mahavir Jayanti"
+    },
+    "2027-05-09": {
+      "type": "RH",
+      "name": "Unverified - no matching Central or Haryana 2027 holiday notification"
+    },
+    "2027-05-17": {
+      "type": "RH",
+      "name": "Id-ul-Zuha (Bakrid) (subject to moon sighting)"
+    },
+    "2027-05-20": {
+      "type": "CH",
+      "name": "Buddha Purnima"
+    },
+    "2027-06-16": {
+      "type": "RH",
+      "name": "Muharram (subject to moon sighting)"
+    },
+    "2027-07-05": {
+      "type": "RH",
+      "name": "Rath Yatra"
+    },
+    "2027-08-17": {
+      "type": "CH",
+      "name": "Raksha Bandhan"
+    },
+    "2027-08-25": {
+      "type": "CH",
+      "name": "Janmashtami"
+    },
+    "2027-09-04": {
+      "type": "RH",
+      "name": "Ganesh Chaturthi / Vinayak Chaturthi"
+    },
+    "2027-09-12": {
+      "type": "RH",
+      "name": "Onam / Thiru Onam"
+    },
+    "2027-10-06": {
+      "type": "RH",
+      "name": "Unverified - no matching Central or Haryana 2027 holiday notification"
+    },
+    "2027-10-07": {
+      "type": "RH",
+      "name": "Unverified - no matching Central or Haryana 2027 holiday notification"
+    },
+    "2027-10-08": {
+      "type": "CH",
+      "name": "Dussehra (Vijaya Dashami) (verify date against 2027-10-09)"
+    },
+    "2027-10-15": {
+      "type": "RH",
+      "name": "Maharishi Valmiki Jayanti"
+    },
+    "2027-10-18": {
+      "type": "RH",
+      "name": "Karva Chauth"
+    },
+    "2027-10-28": {
+      "type": "RH",
+      "name": "Naraka Chaturdashi / Choti Diwali"
+    },
+    "2027-10-29": {
+      "type": "CH",
+      "name": "Diwali (Deepavali)"
+    },
+    "2027-10-30": {
+      "type": "RH",
+      "name": "Govardhan Puja / Vishvakarma Day"
+    },
+    "2027-10-31": {
+      "type": "RH",
+      "name": "Bhai Dooj / Sardar Vallabhbhai Patel Jayanti"
+    },
+    "2027-11-04": {
+      "type": "CH",
+      "name": "Chhath Puja"
+    },
+    "2027-11-24": {
+      "type": "RH",
+      "name": "Guru Teg Bahadur's Martyrdom Day"
+    },
+    "2027-12-12": {
+      "type": "RH",
+      "name": "Unverified - no matching Central or Haryana 2027 holiday notification"
+    },
+    "2027-12-24": {
+      "type": "RH",
+      "name": "Christmas Eve / Guru Brahmanand Jayanti"
+    }
+  }
+}

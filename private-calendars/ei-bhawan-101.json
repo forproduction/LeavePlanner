@@ -1,0 +1,191 @@
+{
+  "year": 2027,
+  "siteId": "ei-bhawan-101",
+  "siteName": "EI Bhawan (101)",
+  "holidays": {
+    "2027-01-15": {
+      "type": "CH",
+      "name": "Pongal / Guru Gobind Singh's Birthday"
+    },
+    "2027-01-26": {
+      "type": "CH",
+      "name": "Republic Day"
+    },
+    "2027-03-10": {
+      "type": "CH",
+      "name": "Id-ul-Fitr"
+    },
+    "2027-03-23": {
+      "type": "CH",
+      "name": "Holi"
+    },
+    "2027-03-26": {
+      "type": "CH",
+      "name": "Good Friday"
+    },
+    "2027-04-19": {
+      "type": "CH",
+      "name": "Mahavir Jayanti"
+    },
+    "2027-05-17": {
+      "type": "CH",
+      "name": "Id-ul-Zuha (Bakrid)"
+    },
+    "2027-05-20": {
+      "type": "CH",
+      "name": "Buddha Purnima"
+    },
+    "2027-08-17": {
+      "type": "CH",
+      "name": "Raksha Bandhan"
+    },
+    "2027-08-25": {
+      "type": "CH",
+      "name": "Janmashtami (Vaishnav)"
+    },
+    "2027-10-29": {
+      "type": "CH",
+      "name": "Diwali (Deepavali)"
+    },
+    "2027-11-04": {
+      "type": "CH",
+      "name": "Chhath Puja / Pratihar Shashthi"
+    },
+    "2027-08-15": {
+      "type": "CH",
+      "name": "Independence Day / Id-e-Milad"
+    },
+    "2027-10-02": {
+      "type": "CH",
+      "name": "Gandhi Jayanti"
+    },
+    "2027-10-09": {
+      "type": "CH",
+      "name": "Dussehra"
+    },
+    "2027-11-14": {
+      "type": "CH",
+      "name": "Guru Nanak's Birthday"
+    },
+    "2027-12-25": {
+      "type": "CH",
+      "name": "Christmas Day"
+    },
+    "2027-01-01": {
+      "type": "RH",
+      "name": "New Year's Day"
+    },
+    "2027-01-14": {
+      "type": "RH",
+      "name": "Makar Sankranti / Magha Bihu"
+    },
+    "2027-02-11": {
+      "type": "RH",
+      "name": "Basant Panchami / Sri Panchami"
+    },
+    "2027-02-19": {
+      "type": "RH",
+      "name": "Shivaji Jayanti"
+    },
+    "2027-02-20": {
+      "type": "RH",
+      "name": "Guru Ravidas's Birthday"
+    },
+    "2027-03-02": {
+      "type": "RH",
+      "name": "Swami Dayananda Saraswati Jayanti"
+    },
+    "2027-03-05": {
+      "type": "RH",
+      "name": "Jamat-ul-Vida"
+    },
+    "2027-03-06": {
+      "type": "RH",
+      "name": "Maha Shivratri"
+    },
+    "2027-03-22": {
+      "type": "RH",
+      "name": "Holika Dahan / Dolyatra"
+    },
+    "2027-03-28": {
+      "type": "RH",
+      "name": "Easter Sunday"
+    },
+    "2027-04-07": {
+      "type": "RH",
+      "name": "Chaitra Sukladi / Gudi Padava / Ugadi"
+    },
+    "2027-04-14": {
+      "type": "RH",
+      "name": "Vaisakhi / Vishu / Dr. B.R. Ambedkar Jayanti"
+    },
+    "2027-04-15": {
+      "type": "RH",
+      "name": "Ram Navami / Vaisakhadi / Bohag Bihu"
+    },
+    "2027-05-09": {
+      "type": "RH",
+      "name": "Rabindranath Tagore's Birthday"
+    },
+    "2027-06-16": {
+      "type": "RH",
+      "name": "Muharram"
+    },
+    "2027-07-05": {
+      "type": "RH",
+      "name": "Rath Yatra"
+    },
+    "2027-09-04": {
+      "type": "RH",
+      "name": "Ganesh Chaturthi"
+    },
+    "2027-09-12": {
+      "type": "RH",
+      "name": "Onam"
+    },
+    "2027-10-06": {
+      "type": "RH",
+      "name": "Dussehra (Saptami)"
+    },
+    "2027-10-07": {
+      "type": "RH",
+      "name": "Dussehra (Maha Ashtami)"
+    },
+    "2027-10-08": {
+      "type": "RH",
+      "name": "Dussehra (Maha Navami)"
+    },
+    "2027-10-15": {
+      "type": "RH",
+      "name": "Maharishi Valmiki's Birthday"
+    },
+    "2027-10-18": {
+      "type": "RH",
+      "name": "Karaka Chaturthi (Karwa Chauth)"
+    },
+    "2027-10-28": {
+      "type": "RH",
+      "name": "Naraka Chaturdasi"
+    },
+    "2027-10-30": {
+      "type": "RH",
+      "name": "Govardhan Puja"
+    },
+    "2027-10-31": {
+      "type": "RH",
+      "name": "Bhai Dooj"
+    },
+    "2027-11-24": {
+      "type": "RH",
+      "name": "Guru Tegh Bahadur's Martyrdom Day"
+    },
+    "2027-12-12": {
+      "type": "RH",
+      "name": "Hazrat Ali's Birthday"
+    },
+    "2027-12-24": {
+      "type": "RH",
+      "name": "Christmas Eve"
+    }
+  }
+}

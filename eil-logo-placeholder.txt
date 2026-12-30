@@ -1,0 +1,1 @@
+Place your official EIL logo image here and name it eil-logo.png. Keep it in the same folder as index.html.
